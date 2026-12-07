@@ -2,7 +2,7 @@ export const projectDetails = {
   id: 2,
   title: "Rock Sense",
   subTitle: "Mobile App",
-  coverFileName: "Rock Sense - Cover.jpg",
+  coverFileName: "Rock Sense - Cover 6.png",
   type: "Mobile Application",
   client: "Nature Research Centre, Lithuania",
   role: ["Product Designer"],
@@ -10,7 +10,7 @@ export const projectDetails = {
   year: "2026",
   template: [
     {
-      file: "Rock Sense Logo.png",
+      file: "Rock Sense Presentation Screen 12.png",
     },
     {
       array: [
@@ -29,7 +29,7 @@ export const projectDetails = {
       ]
     },
     {
-      file: "Rock Sense App Icon.png",
+      file: "app icon rock sense.png",
     },
     {
       array: [

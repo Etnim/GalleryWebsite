@@ -2,7 +2,7 @@ export const projectDetails = {
   id: 1,
   title: "Humanified",
   subTitle: "Web App",
-  coverFileName: "Kreemikas-oranžilise padjaga Humanified sülearvuti 1.jpg",
+  coverFileName: "„Humanified“ - Cover Image Compressed.png",
   type: "Web Application",
   client: "Zenko Apps, Lithuania",
   role: ["Product Designer"],
